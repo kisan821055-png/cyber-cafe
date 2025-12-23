@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Speed Cyber Cafe</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+:root{
+  --bg:#f4f6f8;
+  --text:#222;
+  --card:#ffffff;
+  --accent:#00bcd4;
+}
+body.dark{
+  --bg:#0f172a;
+  --text:#e5e7eb;
+  --card:#1e293b;
+  --accent:#38bdf8;
+}
+
+body{
+  margin:0;
+  font-family:Segoe UI, sans-serif;
+  background:var(--bg);
+  color:var(--text);
+  transition:.3s;
+}
+
+header{
+  background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+  color:#fff;
+  padding:70px 20px;
+  text-align:center;
+}
+
+header h1{font-size:42px;margin:10px 0;}
+header p{opacity:.9}
+
+nav{
+  background:#000;
+  display:flex;
+  justify-content:center;
+  gap:20px;
+  padding:12px;
+  flex-wrap:wrap;
+}
+
+nav a{
+  color:#fff;
+  text-decoration:none;
+  font-weight:600;
+}
+
+.toggle{
+  position:fixed;
+  top:15px;
+  right:15px;
+  background:var(--accent);
+  padding:8px 14px;
+  border-radius:20px;
+  cursor:pointer;
+  font-weight:bold;
+}
+
+section{
+  padding:60px 20px;
+  max-width:1200px;
+  margin:auto;
+}
+
+h2{
+  text-align:center;
+  color:var(--accent);
+  margin-bottom:40px;
+}
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:25px;
+}
+
+.card{
+  background:var(--card);
+  padding:25px;
+  border-radius:16px;
+  box-shadow:0 10px 25px rgba(0,0,0,.15);
+  text-align:center;
+  transition:.3s;
+}
+
+.card:hover{transform:translateY(-10px)}
+
+.card h3{margin:10px 0}
+
+.price{
+  font-size:22px;
+  font-weight:bold;
+  color:var(--accent);
+}
+
+.box{
+  background:var(--card);
+  padding:30px;
+  border-radius:16px;
+  box-shadow:0 10px 25px rgba(0,0,0,.15);
+  text-align:center;
+}
+
+input,select,button{
+  width:100%;
+  padding:12px;
+  margin:10px 0;
+  border-radius:10px;
+  border:1px solid #ccc;
+  font-size:16px;
+}
+
+button{
+  background:var(--accent);
+  border:none;
+  font-weight:bold;
+  cursor:pointer;
+}
+
+footer{
+  background:#000;
+  color:#fff;
+  text-align:center;
+  padding:20px;
+}
+
+.whatsapp{
+  position:fixed;
+  bottom:20px;
+  right:20px;
+  background:#25D366;
+  color:#fff;
+  padding:15px 18px;
+  border-radius:50%;
+  font-size:22px;
+  text-decoration:none;
+  box-shadow:0 8px 15px rgba(0,0,0,.3);
+}
+</style>
+</head>
+
+<body>
+
+<div class="toggle" onclick="toggleMode()">🌙 Mode</div>
+
+<header>
+  <h1>⚡ SPEED CYBER CAFE</h1>
+  <p>Internet • Aadhaar • Banking • Online Services</p>
+</header>
+
+<nav>
+  <a href="#services">Services</a>
+  <a href="#aadhaar">Aadhaar</a>
+  <a href="#banking">Banking</a>
+  <a href="#booking">Booking</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<!-- SERVICES -->
+<section id="services">
+<h2>Cyber Cafe Services</h2>
+<div class="grid">
+  <div class="card">💻<h3>Internet Browsing</h3><p>High-speed internet</p></div>
+  <div class="card">🖨️<h3>Printing</h3><p>Color & B/W</p></div>
+  <div class="card">📄<h3>Scan & Xerox</h3><p>Fast document work</p></div>
+  <div class="card">🎮<h3>Gaming</h3><p>PC gaming</p></div>
+  <div class="card">📧<h3>Online Forms</h3><p>Govt & private</p></div>
+  <div class="card">💾<h3>Data Transfer</h3><p>USB & file sharing</p></div>
+</div>
+</section>
+
+<!-- AADHAAR -->
+<section id="aadhaar">
+<h2>Aadhaar Services</h2>
+<div class="grid">
+  <div class="card">🆔<h3>Mobile Number Update</h3></div>
+  <div class="card">👶<h3>Child Enrolment</h3></div>
+  <div class="card">✏️<h3>Name / DOB Correction</h3></div>
+  <div class="card">🏠<h3>Address Update</h3></div>
+  <div class="card">🖨️<h3>Aadhaar Print</h3></div>
+</div>
+</section>
+
+<!-- BANKING -->
+<section id="banking">
+<h2>Banking Services (AEPS)</h2>
+<div class="grid">
+  <div class="card">🏧<h3>Cash Withdrawal</h3></div>
+  <div class="card">💰<h3>Balance Enquiry</h3></div>
+  <div class="card">🏦<h3>Account Opening</h3></div>
+  <div class="card">🔁<h3>Money Transfer</h3></div>
+  <div class="card">📘<h3>Mini Statement</h3></div>
+</div>
+</section>
+
+<!-- BOOKING -->
+<section id="booking">
+<h2>Book on WhatsApp</h2>
+<div class="box">
+  <input id="name" placeholder="Your Name">
+  <input id="phone" placeholder="Phone Number">
+  <select id="service">
+    <option>Internet</option>
+    <option>Aadhaar Service</option>
+    <option>Banking Service</option>
+    <option>Printing</option>
+  </select>
+  <input id="09:00 AM" type="06:00 PM">
+  <button onclick="sendWhatsApp()">📲 Book Now</button>
+  <p><b>Scan QR at Shop for Instant Booking</b></p>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+<h2>Contact Us</h2>
+<div class="box">
+  <p>📍 COMMON SERVICE CENTER BAHUVARA </p>
+  <p>📞 9934443342</p>
+  <p>⏰ 8:00 AM – 10:00 PM</p>
+</div>
+</section>
+
+<footer>
+<p>© 2025 Speed Cyber Cafe | All Services Available</p>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/7981360964/9934443342" target="_blank">💬</a>
+
+<script>
+function toggleMode(){
+  document.body.classList.toggle("dark");
+}
+
+function sendWhatsApp(){
+  var msg =
+  "Hello Speed Cyber Cafe,%0A"+
+  "Name: "+name.value+"%0A"+
+  "Phone: "+phone.value+"%0A"+
+  "Service: "+service.value+"%0A"+
+  "Time: "+time.value;
+
+  window.open("https://wa.me/91XXXXXXXXXX?text="+msg,"_blank");
+}
+</script>
+
+</body>
+</html>
